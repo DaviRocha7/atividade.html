@@ -1,0 +1,22 @@
+<h2>Calculadora simples</h2>
+<input id="n1" type="number" placeholder="Digite um Número ">
+<input id="n2" type="number" placeholder="Digite outro Número ">
+<button onclick="somar()">somar</button>
+<button onclick="subtrair()">subtrair</button>
+<p id="resultado"></p>
+<p id="mensagem">Clique aqui para mudar</p>
+
+<script>
+    function somar(){
+        let n1 = Number(document.getElementById("n1").value);
+        let n2 = Number(document.getElementById("n2").value);
+        let soma = n1 + n2;
+        document.getElementById("resultado").innerText = "Resultado= " + soma;
+    }
+     function subtrair(){
+        let n1 = Number(document.getElementById("n1").value);
+        let n2 = Number(document.getElementById("n2").value);
+        let subtrair = n1 - n2;
+        document.getElementById("resultado").innerText = "Resultado= " + subtrair;
+    }
+</script>
